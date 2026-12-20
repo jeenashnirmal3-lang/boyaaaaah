@@ -1,0 +1,6 @@
+{
+  "name": "Booyah Vault",
+  "description": "Discounted Free Fire Diamonds, Evo Guns, Emotes, and Passes store with UID lookup and UPI QR checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
