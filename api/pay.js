@@ -1,5 +1,6 @@
 export default async function handler(req, res) {
   const { amount, orderId, mobile } = req.body;
+  const sendAmount = amount < 100 ? 100 : amount;
 
   const r = await fetch('https://ed-pay.space/api/public/payment/order/create/inr', {
     method: 'POST',
@@ -10,7 +11,7 @@ export default async function handler(req, res) {
     },
     body: JSON.stringify({
       merOrderNo: orderId,
-      amount: String(amount),
+      amount: String(sendAmount),
       mobile: mobile || '9999999999',
       notifyUrl: 'https://jeenashera.online/api/callback',
       returnUrl: 'https://jeenashera.online/'
